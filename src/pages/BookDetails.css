@@ -1,0 +1,171 @@
+.book-details {
+  padding: 2rem 0;
+}
+
+.back-btn {
+  background: transparent;
+  color: var(--primary);
+  font-weight: 500;
+  padding: 0.5rem 0;
+  margin-bottom: 2rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: transform 0.2s;
+}
+
+.back-btn:hover {
+  transform: translateX(-4px);
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 3rem;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px var(--shadow);
+}
+
+.book-cover-large img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px var(--shadow);
+}
+
+.book-details-info h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: var(--dark);
+}
+
+.author {
+  color: var(--secondary);
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+  font-weight: normal;
+}
+
+.book-meta-details {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+  font-size: 0.875rem;
+}
+
+.genre-tag {
+  background: var(--primary);
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.description {
+  line-height: 1.6;
+  color: var(--secondary);
+  margin-bottom: 1.5rem;
+}
+
+.formats {
+  margin-bottom: 2rem;
+}
+
+.formats strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--dark);
+}
+
+.format-tags {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.format-tag {
+  background: var(--light);
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 500;
+  border: 1px solid var(--border);
+}
+
+.price-section {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  padding: 1.5rem 0;
+  border-top: 2px solid var(--border);
+  border-bottom: 2px solid var(--border);
+}
+
+.price-large {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--primary);
+}
+
+.buy-btn {
+  background: var(--primary);
+  color: white;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.buy-btn:hover {
+  background: var(--primary-dark);
+}
+
+.in-cart-btn {
+  background: var(--secondary);
+  color: white;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.in-cart-btn:hover {
+  background: var(--dark);
+}
+
+.purchased-btn {
+  background: var(--success);
+  color: white;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+.features {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.feature {
+  color: var(--success);
+  font-weight: 500;
+}
+
+@media (max-width: 968px) {
+  .details-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .book-cover-large {
+    max-width: 350px;
+    margin: 0 auto;
+  }
+}
